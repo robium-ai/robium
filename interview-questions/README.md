@@ -13,7 +13,14 @@ not reports of questions asked by a company.
 | Systems | [Design behavior for stale motion commands](questions/stale-commands.md) |
 | Evaluation | [Decide whether an autonomy change is better](questions/evaluate-autonomy.md) |
 
-## Contribute through a pull request
+## Website form
+
+The website's contribution form creates a Markdown file and pull request on
+the contributor's behalf, without GitHub sign-in. This integration is currently
+available in the maintainer's local preview, not deployed publicly. Submissions
+and optional attribution are public; attribution is self-reported.
+
+## Contribute directly on GitHub
 
 1. Copy [QUESTION_TEMPLATE.md](QUESTION_TEMPLATE.md) into
    `interview-questions/submissions/<short-descriptive-name>.md` using GitHub's
@@ -23,8 +30,9 @@ not reports of questions asked by a company.
 3. Select **Propose changes**, then **Create pull request**. If you have write
    access, select a new branch rather than committing directly to `main`.
 
-GitHub can create a fork for contributors without write access. A GitHub account
-is required, and your account and contribution history will be public.
+GitHub can create a fork for contributors without write access. Direct GitHub
+editing requires an account, and your account and contribution history will
+be public. This account requirement does not apply to the website form.
 
 Only share material you are permitted to publish. Do not include confidential
 interview materials or other people's identifying details. Rephrase experiences
